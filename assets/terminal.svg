@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="350" viewBox="0 0 860 350" role="img" aria-label="~ $ whoami → 苗朋">
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono","Microsoft YaHei","PingFang SC",monospace;font-size:15px}
+  .p{fill:#1a7f37} .c{fill:#1f2328;font-weight:600} .o{fill:#59636e} .hl{fill:#1f2328;font-weight:700} .f{fill:#9a6700} .cur{fill:#1a7f37}
+  @media (prefers-color-scheme: dark) {
+    .p{fill:#3fb950} .c{fill:#f0f6fc} .o{fill:#9198a1} .hl{fill:#f0f6fc} .f{fill:#d29922} .cur{fill:#3fb950}
+  }
+</style>
+<defs><clipPath id="c1"><rect x="40.0" y="7" height="27" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0" calcMode="discrete" begin="0.60s" dur="0.46s" fill="freeze"/></rect></clipPath><clipPath id="c2"><rect x="40.0" y="69" height="27" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0" calcMode="discrete" begin="2.00s" dur="0.91s" fill="freeze"/></rect></clipPath><clipPath id="c3"><rect x="40.0" y="131" height="27" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0;72.0;81.0;90.0;99.0;108.0;117.0;126.0;135.0;144.0;153.0;162.0;171.0;180.0;189.0;198.0;207.0;216.0;225.0;234.0;243.0;252.0;261.0;270.0;279.0;288.0" calcMode="discrete" begin="3.87s" dur="2.15s" fill="freeze"/></rect></clipPath><clipPath id="c4"><rect x="40.0" y="193" height="27" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0" calcMode="discrete" begin="6.96s" dur="0.46s" fill="freeze"/></rect></clipPath><clipPath id="c5"><rect x="40.0" y="255" height="27" width="0"><animate attributeName="width" values="0.0;9.0;18.0;27.0;36.0;45.0;54.0;63.0" calcMode="discrete" begin="8.37s" dur="0.52s" fill="freeze"/></rect></clipPath></defs>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0.40s" fill="freeze"/><text x="4" y="26" class="p">~ $ </text><text x="40.0" y="26" class="c" clip-path="url(#c1)">whoami</text></g>
+<text x="4" y="53" opacity="0"><tspan class="hl">苗朋</tspan><tspan class="o"> · miaopeng233</tspan><set attributeName="opacity" to="1" begin="1.35s" fill="freeze"/></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="1.80s" fill="freeze"/><text x="4" y="88" class="p">~ $ </text><text x="40.0" y="88" class="c" clip-path="url(#c2)">ls ~/projects</text></g>
+<text x="4" y="115" opacity="0"><tspan class="o">ls: 无法打开 '~/projects'：权限不够</tspan><set attributeName="opacity" to="1" begin="3.21s" fill="freeze"/></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="3.67s" fill="freeze"/><text x="4" y="150" class="p">~ $ </text><text x="40.0" y="150" class="c" clip-path="url(#c3)">git log --since='1 year' | wc -l</text></g>
+<text x="4" y="177" opacity="0"><tspan class="o">344 次贡献，大部分发生在你看不见的地方</tspan><set attributeName="opacity" to="1" begin="6.31s" fill="freeze"/></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="6.76s" fill="freeze"/><text x="4" y="212" class="p">~ $ </text><text x="40.0" y="212" class="c" clip-path="url(#c4)">uptime</text></g>
+<text x="4" y="239" opacity="0"><tspan class="o">在 GitHub 上第 2530 天</tspan><set attributeName="opacity" to="1" begin="7.72s" fill="freeze"/></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="8.17s" fill="freeze"/><text x="4" y="274" class="p">~ $ </text><text x="40.0" y="274" class="c" clip-path="url(#c5)">fortune</text></g>
+<text x="4" y="301" opacity="0"><tspan class="f">离线可用，是一种温柔。</tspan><set attributeName="opacity" to="1" begin="9.19s" fill="freeze"/></text>
+<g opacity="0"><set attributeName="opacity" to="1" begin="9.63s" fill="freeze"/><text x="4" y="336" class="p">~ $ </text><rect x="40.0" y="322" width="9" height="18" class="cur"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" begin="9.63s" repeatCount="indefinite"/></rect></g>
+</svg>
