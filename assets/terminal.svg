@@ -12,7 +12,7 @@
 <g opacity="0"><set attributeName="opacity" to="1" begin="1.80s" fill="freeze"/><text x="4" y="88" class="p">~ $ </text><text x="40.0" y="88" class="c" clip-path="url(#c2)">ls ~/projects</text></g>
 <text x="4" y="115" opacity="0"><tspan class="o">ls: 无法打开 '~/projects'：权限不够</tspan><set attributeName="opacity" to="1" begin="3.21s" fill="freeze"/></text>
 <g opacity="0"><set attributeName="opacity" to="1" begin="3.67s" fill="freeze"/><text x="4" y="150" class="p">~ $ </text><text x="40.0" y="150" class="c" clip-path="url(#c3)">git log --since='1 year' | wc -l</text></g>
-<text x="4" y="177" opacity="0"><tspan class="o">344 次贡献，大部分发生在你看不见的地方</tspan><set attributeName="opacity" to="1" begin="6.31s" fill="freeze"/></text>
+<text x="4" y="177" opacity="0"><tspan class="o">345 次贡献，大部分发生在你看不见的地方</tspan><set attributeName="opacity" to="1" begin="6.31s" fill="freeze"/></text>
 <g opacity="0"><set attributeName="opacity" to="1" begin="6.76s" fill="freeze"/><text x="4" y="212" class="p">~ $ </text><text x="40.0" y="212" class="c" clip-path="url(#c4)">uptime</text></g>
 <text x="4" y="239" opacity="0"><tspan class="o">在 GitHub 上第 2530 天</tspan><set attributeName="opacity" to="1" begin="7.72s" fill="freeze"/></text>
 <g opacity="0"><set attributeName="opacity" to="1" begin="8.17s" fill="freeze"/><text x="4" y="274" class="p">~ $ </text><text x="40.0" y="274" class="c" clip-path="url(#c5)">fortune</text></g>
