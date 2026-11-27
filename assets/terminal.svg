@@ -14,8 +14,8 @@
 <g opacity="0"><set attributeName="opacity" to="1" begin="3.67s" fill="freeze"/><text x="4" y="150" class="p">~ $ </text><text x="40.0" y="150" class="c" clip-path="url(#c3)">git log --since='1 year' | wc -l</text></g>
 <text x="4" y="177" opacity="0"><tspan class="o">345 次贡献，大部分发生在你看不见的地方</tspan><set attributeName="opacity" to="1" begin="6.31s" fill="freeze"/></text>
 <g opacity="0"><set attributeName="opacity" to="1" begin="6.76s" fill="freeze"/><text x="4" y="212" class="p">~ $ </text><text x="40.0" y="212" class="c" clip-path="url(#c4)">uptime</text></g>
-<text x="4" y="239" opacity="0"><tspan class="o">在 GitHub 上第 2530 天</tspan><set attributeName="opacity" to="1" begin="7.72s" fill="freeze"/></text>
+<text x="4" y="239" opacity="0"><tspan class="o">在 GitHub 上第 2531 天</tspan><set attributeName="opacity" to="1" begin="7.72s" fill="freeze"/></text>
 <g opacity="0"><set attributeName="opacity" to="1" begin="8.17s" fill="freeze"/><text x="4" y="274" class="p">~ $ </text><text x="40.0" y="274" class="c" clip-path="url(#c5)">fortune</text></g>
-<text x="4" y="301" opacity="0"><tspan class="f">离线可用，是一种温柔。</tspan><set attributeName="opacity" to="1" begin="9.19s" fill="freeze"/></text>
+<text x="4" y="301" opacity="0"><tspan class="f">小而稳，胜过大而全。</tspan><set attributeName="opacity" to="1" begin="9.19s" fill="freeze"/></text>
 <g opacity="0"><set attributeName="opacity" to="1" begin="9.63s" fill="freeze"/><text x="4" y="336" class="p">~ $ </text><rect x="40.0" y="322" width="9" height="18" class="cur"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" begin="9.63s" repeatCount="indefinite"/></rect></g>
 </svg>
